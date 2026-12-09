@@ -10,8 +10,8 @@
     "name": "金牌 • 影视"
   },
   "csp_HkTv|http://www.hktvyb.vip/": {
-    "fails": 20,
-    "last_fail": "2026-12-06",
+    "fails": 21,
+    "last_fail": "2026-12-10",
     "name": "TVB云播影视"
   },
   "csp_Glod|": {
@@ -55,18 +55,23 @@
     "name": "🌼豆瓣┃影视🌼"
   },
   "csp_Jpys|https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn": {
-    "fails": 7,
-    "last_fail": "2026-12-06",
+    "fails": 8,
+    "last_fail": "2026-12-10",
     "name": "金牌 • 影视"
   },
   "csp_Czsapp|https://www.4kcz.com": {
-    "fails": 7,
-    "last_fail": "2026-12-06",
+    "fails": 8,
+    "last_fail": "2026-12-10",
     "name": "厂长 • 影视"
   },
   "jszyapi.com/api.php/provide/vod": {
     "fails": 3,
     "last_fail": "2026-11-28",
     "name": "🌼极速┃资源🌼"
+  },
+  "csp_Wwys|https://vip.wwgz.cn:5200": {
+    "fails": 1,
+    "last_fail": "2026-12-10",
+    "name": "旺旺 • 影视"
   }
 }
