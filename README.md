@@ -8,9 +8,7 @@
 
 蜂蜜影视 → 设置 → 点播 → 配置地址，填入：
 
-```
-https://tvbox-202610-1503022424.cos.ap-guangzhou.myqcloud.com/my_interface.json
-```
+
 
 备用地址（主地址失效时用，仅直连源可用）：
 
