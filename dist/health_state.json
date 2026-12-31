@@ -68,5 +68,15 @@
     "fails": 5,
     "last_fail": "2026-12-30",
     "name": "旺旺 • 影视"
+  },
+  "ffzy1.tv/api.php/provide/vod": {
+    "fails": 1,
+    "last_fail": "2026-12-31",
+    "name": "🌼非凡┃资源🌼"
+  },
+  "so.yinpai.xyz/wanpan.php": {
+    "fails": 1,
+    "last_fail": "2026-12-31",
+    "name": "盘搜|集合"
   }
 }
