@@ -68,5 +68,15 @@
     "fails": 5,
     "last_fail": "2026-12-30",
     "name": "旺旺 • 影视"
+  },
+  "so.yinpai.xyz/wanpan.php": {
+    "fails": 1,
+    "last_fail": "2027-01-01",
+    "name": "盘搜|集合"
+  },
+  "zhangqun1818.serv00.net/cj/cjjh.php": {
+    "fails": 1,
+    "last_fail": "2027-01-01",
+    "name": "采集集合+"
   }
 }
